@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gn-math | Down for Maintenance</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --accent-color: #58a6ff;
+            --text-color: #c9d1d9;
+            --secondary-text: #8b949e;
+        }
+
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+
+        /* Moving Math Background */
+        .math-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            opacity: 0.05;
+            pointer-events: none;
+            font-size: 2rem;
+            line-height: 1.5;
+            white-space: pre;
+            animation: move-bg 60s linear infinite;
+        }
+
+
+        @keyframes move-bg {
+            from { transform: translateY(0); }
+            to { transform: translateY(-50%); }
+        }
+
+
+        .container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding: 2rem;
+        }
+
+
+        .logo {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--accent-color);
+            letter-spacing: -2px;
+            margin-bottom: 1rem;
+            display: inline-block;
+            border: 3px solid var(--accent-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+        }
+
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+
+        p {
+            color: var(--secondary-text);
+            font-size: 1.1rem;
+            max-width: 400px;
+            margin: 0 auto 2rem;
+        }
+
+
+        .status-badge {
+            display: inline-block;
+            background: rgba(88, 166, 255, 0.1);
+            color: var(--accent-color);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid rgba(88, 166, 255, 0.3);
+        }
+
+
+        /* Simple animation for the badge */
+        .pulse {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            margin-right: 8px;
+            box-shadow: 0 0 0 rgba(88, 166, 255, 0.4);
+            animation: pulse-animation 2s infinite;
+        }
+
+
+        @keyframes pulse-animation {
+            0% { box-shadow: 0 0 0 0 rgba(88, 166, 255, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(88, 166, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(88, 166, 255, 0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="math-bg">
+∫(x²)dx  ∑(n=1,∞)  π≈3.14  √(-1)=i  e=mc²  sin(θ)  log(b)
+f'(x)  lim(x→∞)  Δy/Δx  E=hf  A=πr²  x=(-b±√D)/2a
+∞  Σ  λ  μ  δ  Ω  α  β  γ  θ  φ  ψ  ζ  η  λ
+(a+b)²  n!  log₁₀  dy/dx  P(A|B)  matrix[0,1]
+∫(x²)dx  ∑(n=1,∞)  π≈3.14  √(-1)=i  e=mc²  sin(θ)  log(b)
+f'(x)  lim(x→∞)  Δy/Δx  E=hf  A=πr²  x=(-b±√D)/2a
+    </div>
+
+
+    <div class="container">
+        <div class="logo">GN</div>
+        <h1>gn-math is recalibrating</h1>
+        <p>Our servers are currently undergoing maintenance to bring you more math-based games and tools.</p> <div> Creator: Jeff L </div> <div> GN-MATH is Down because too much people have it and </div> <div> and people do the soundboard too much I might put the site back up when I put a login page for the home </div> <div> or i'll delete or disable the sound board </div>
+<br>
+<br>
+        <div class="status-badge">
+            <span class="pulse"></span> Calculating estimated uptime...
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
